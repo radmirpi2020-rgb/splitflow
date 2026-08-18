@@ -1,0 +1,21 @@
+{
+  "name": "SplitFlow Pro — расчет совместных трат",
+  "short_name": "SplitFlow Pro",
+  "description": "Сведение балансов, сплит расходов и оптимизация переводов без регистрации и сервера.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "ru",
+  "categories": ["finance", "productivity", "travel"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

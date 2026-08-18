@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<title>SplitFlow Pro</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<script>
+		// GitHub Pages не умеет SPA-fallback: несуществующие пути отдают 404.html.
+		// Перенаправляем на корень, где приложение подхватит параметры (?e=, ?demo=1).
+		sessionStorage.setItem('splitflow.redirect', location.pathname + location.search + location.hash);
+		location.replace('/');
+	</script>
+</head>
+<body style="background:#0f172a;color:#94a3b8;font-family:system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0">
+	<div style="text-align:center">
+		<h1 style="color:#e2e8f0">Переход в SplitFlow Pro…</h1>
+		<p>Если ничего не произошло — <a href="/" style="color:#818cf8">откройте главную</a></p>
+	</div>
+</body>
+</html>
